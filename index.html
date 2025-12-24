@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>� A Special Christmas Gift For You!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Initial Screen -->
+        <div class="intro-screen" id="introScreen">
+            <div class="brand-header">
+                <div class="brand-text">Make something</div>
+                <div class="brand-lovable">Lovable</div>
+            </div>
+            <div class="xmas-logo">X-Mas</div>
+            <h1 class="title">A Special Gift For You</h1>
+            <p class="subtitle">Someone special got you something</p>
+            <div class="gift-box-container" id="giftBox">
+                <div class="gift-icon">🎁</div>
+                <p class="click-hint">Click to open your gift</p>
+            </div>
+        </div>
+
+        <!-- Reveal Screen -->
+        <div class="reveal-screen hidden" id="revealScreen">
+            <div class="reveal-content">
+                <div class="brand-header">
+                    <div class="brand-text">Make something</div>
+                    <div class="brand-lovable">Lovable</div>
+                </div>
+                <div class="xmas-logo small">X-Mas</div>
+                <h2 class="reveal-title">Your Gift</h2>
+                <div class="gift-card">
+                    <div class="gift-badge">🎁</div>
+                    <h3 class="gift-name">Loveable Pro</h3>
+                    <p class="gift-duration">1 Month Subscription</p>
+                    <p class="gift-message">
+                        Build amazing things with AI.<br>
+                        Create, innovate, and bring your ideas to life.
+                    </p>
+                </div>
+                <div class="email-notice">
+                    <p class="email-text">Check your email for the gift details</p>
+                </div>
+                <button class="replay-btn" id="replayBtn">
+                    Open Again
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
